@@ -35,3 +35,7 @@ Compiled and verified the final production bundle using external SSD staging. Cl
 
 S.D.G.: Gives Pebble wearers a readable clock that shows where the sun sits during the day.
 Feynman gap: Physical phone permission and watch behavior remain unverified.
+
+## Checkpoint Log
+
+- 2026-12-09 06:55 — commit: feat: Shadow Type source, store media and release records | .gitignore,README.md,assets/fonts/BebasNeue-Regular.ttf,execution/prepare_digits.py,knowledge/ERRORS.md
