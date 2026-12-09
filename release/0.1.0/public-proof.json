@@ -1,0 +1,47 @@
+{
+  "url": "https://apps.repebble.com/ec6182efc936432f8dfae472",
+  "pbw": "https://appstore-api.repebble.com/api/assets/pbw/ec6182efc936432f8dfae472/0.1.0/7bf12520-fc21-41e1-8d2f-58f3b40c3192.pbw",
+  "galleries": {
+    "emery": [
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/emery/09c0c604-bb78-4a14-8b77-177828bf214a.gif",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/emery/a2e0373a-6a6a-4601-9997-674c75633762.png",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/emery/e21c9510-a8c4-478a-8654-c13004ede0e5.png"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/gabbro/b9161370-f4d4-4b5a-a00a-053b51fdc9cd.gif",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/gabbro/dd2218e4-c16e-4747-8e19-0c833523e2de.png",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/gabbro/99b189f6-c7cc-4400-8c40-82a6c62d2121.png"
+    ],
+    "chalk": [
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/chalk/4c576409-a926-402e-829e-d115315a579a.gif",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/chalk/5f6023e5-3714-40c8-b9de-300ad01445e0.png",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/chalk/1a2dd434-6de1-4d1b-b3b0-ccda139ded0c.png"
+    ],
+    "aplite": [
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/aplite/ec6c4978-c314-480c-b9c6-be6778506c2a.gif",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/aplite/09f9de89-d4c4-4f22-98ec-412e945a3177.png",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/aplite/51160620-cf61-4e6b-8de1-1437a37174ad.png"
+    ],
+    "basalt": [
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/basalt/3d496117-2677-42b7-a0b3-e30c31f6b41f.gif",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/basalt/73481893-2d5f-4e5a-a3cf-0eec0f65f2b3.png",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/basalt/f5ef9cd4-2ddf-4dea-b54c-c7e92b69676e.png"
+    ],
+    "diorite": [
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/diorite/98c282ab-848d-4a0e-aebc-85be95cad1d4.gif",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/diorite/5998ac53-ec01-43f6-a6e7-e1452fab40e8.png",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/diorite/378229cc-bbed-4c4c-8bab-27a10bd6378e.png"
+    ],
+    "flint": [
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/flint/cb270245-7897-4114-a6da-a57edece9495.gif",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/flint/20385f24-d2f8-4ec0-a696-e73070c150ca.png",
+      "https://assets.repebble.com/screenshots/ec6182efc936432f8dfae472/flint/5405a6e9-7f0d-4972-a95d-88fb7cf0bf2b.png"
+    ]
+  },
+  "pending": [],
+  "animated_frames_exact": true,
+  "animated_durations_exact": true,
+  "png_match": "native geometry and at least 99.9% identical pixels",
+  "version": "0.1.0",
+  "pbw_sha256": "4adcdca35379c0de6dd2a7f62e70d886af8f5e7437e9d281223702d31406f5f8"
+}

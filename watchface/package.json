@@ -1,0 +1,44 @@
+{
+  "name": "shadow-type-watch",
+  "version": "0.2.0",
+  "private": true,
+  "author": "Daniel Bally",
+  "keywords": [
+    "pebble-app"
+  ],
+  "pebble": {
+    "displayName": "Shadow Type",
+    "uuid": "75700bcb-a0c2-46a3-9b55-7f1389e5dddb",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro",
+      "chalk",
+      "aplite",
+      "basalt",
+      "diorite",
+      "flint"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": [
+      "TimeFormat",
+      "DateFormat",
+      "Palette",
+      "ShadowMode",
+      "SolarLat",
+      "SolarLon"
+    ],
+    "resources": {
+      "media": []
+    }
+  },
+  "dependencies": {
+    "@rebble/clay": "1.1.0"
+  }
+}

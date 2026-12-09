@@ -1,28 +1,17 @@
-# shadow-type-watch
+# Shadow Type
 
-Scaffolded from `project-template` using the `workflow-python` profile.
+A Pebble watchface with stacked digits and a cast shadow that changes direction and length through the local day.
 
-## Project Profile
+Choose the watch’s clock format, force 12 or 24 hours, pick a date format or hide the date, and select a palette. Monochrome watches use a hatched shadow in light or dark mode. The clock and shadow work offline.
 
-- `profile`: `workflow-python`
-- `deploy`: `local-only`
-- `runtime`: `pebble`
-- `loop_mode`: `data`
-- `knowledge_level`: `heavy`
+## Build
 
-## Workshop Standard
+From the project root, run the commands below with the Pebble SDK installed.
 
-This project follows the 3-layer architecture:
-
-```text
-directives/     Layer 1 — What to do
-agent           Layer 2 — Decide → Delegate → Verify
-execution/      Layer 3 — Deterministic execution (when this profile uses it)
+```sh
+cd watchface
+npm ci
+pebble build
 ```
 
-## Next Steps
-
-1. Fill in the actual project description here.
-2. Update `task.md` with the first real milestone.
-3. Populate `knowledge/context.md`.
-4. Draft the first workflow directive in `directives/`.
+The installable bundle is written to `watchface/build/watchface.pbw`.
